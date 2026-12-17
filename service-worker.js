@@ -1,4 +1,4 @@
-const CACHE_NAME = 'laman-pdp-v1';
+const CACHE_NAME = 'laman-pdp-v2';
 const APP_FILES = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './assets/logo-smk-convent-klang.png', './assets/guru-nor-raffarina.png',
