@@ -9,16 +9,41 @@
     classes: ''
   };
   const sections = [
-    { key: 'profil', tab: 'Profil Guru', title: 'Pembelajaran, dengan lebih bermakna.', desc: 'Ruang pembelajaran, perancangan dan perkembangan murid.', kicker: 'LAMAN PdP INDIVIDU', stickers: ['📚','✏️','🍎','💡'] },
-    { key: 'dskp', tab: 'DSKP', title: 'Dokumen Standard Kurikulum dan Pentaksiran', desc: 'Rujukan kurikulum dan pentaksiran bagi setiap subjek.', kicker: 'DOKUMEN KURIKULUM', stickers: ['📖','📄','📁','🔗'] },
-    { key: 'rpt', tab: 'RPT', title: 'Rancangan Pengajaran Tahunan', desc: 'Perancangan pengajaran tahunan mengikut subjek.', kicker: 'PERANCANGAN TAHUNAN', stickers: ['🗓️','📋','📒','🔗'] },
-    { key: 'rph', tab: 'RPH', title: 'Rancangan Pengajaran Harian', desc: 'Pautan RPH yang disusun mengikut minggu.', kicker: 'PERANCANGAN HARIAN', stickers: ['📓','🗓️','📑','☁️'] },
-    { key: 'jadual', tab: 'Jadual Kelas', title: 'Jadual Kelas', desc: 'Paparan jadual kelas untuk rujukan dan pembelajaran.', kicker: 'JADUAL PENGAJARAN', stickers: ['🗓️','🕒','📆','🖼️'] },
-    { key: 'kelas', tab: 'Senarai Kelas & Murid', title: 'Senarai Kelas & Murid', desc: 'Senarai kelas di bawah setiap subjek, dengan pautan murid bagi setiap kelas.', kicker: 'SUBJEK DAN KELAS', stickers: ['📚','👥','📁','🔗'] },
-    { key: 'hasil', tab: 'Hasil Kerja Murid', title: 'Hasil Kerja Murid', desc: 'Pautan hasil kerja murid mengikut subjek dan kelas.', kicker: 'HASIL PEMBELAJARAN', stickers: ['📂','🖍️','🖼️','🔗'] },
-    { key: 'pentaksiran', tab: 'Pentaksiran', title: 'Pentaksiran', desc: 'Rekod dan bahan pentaksiran mengikut subjek dan kelas.', kicker: 'REKOD PEMBELAJARAN', stickers: ['📋','☑️','📊','🔗'] }
+    { key: 'profil', tab: 'Profil Guru', title: 'Pembelajaran, dengan lebih bermakna.', desc: 'Ruang pembelajaran, perancangan dan perkembangan murid.', kicker: 'LAMAN PdP INDIVIDU', stickers: ['apple','book','pencil','bulb'] },
+    { key: 'dskp', tab: 'DSKP', title: 'Dokumen Standard Kurikulum dan Pentaksiran', desc: 'Rujukan kurikulum dan pentaksiran bagi setiap subjek.', kicker: 'DOKUMEN KURIKULUM', stickers: ['book','document','folder','link'] },
+    { key: 'rpt', tab: 'RPT', title: 'Rancangan Pengajaran Tahunan', desc: 'Perancangan pengajaran tahunan mengikut subjek.', kicker: 'PERANCANGAN TAHUNAN', stickers: ['calendar','checklist','planner','link'] },
+    { key: 'rph', tab: 'RPH', title: 'Rancangan Pengajaran Harian', desc: 'Pautan RPH yang disusun mengikut minggu.', kicker: 'PERANCANGAN HARIAN', stickers: ['notebook','calendar','document','cloud'] },
+    { key: 'jadual', tab: 'Jadual Kelas', title: 'Jadual Kelas', desc: 'Paparan jadual kelas untuk rujukan dan pembelajaran.', kicker: 'JADUAL PENGAJARAN', stickers: ['calendar','clock','calendarDots','photo'] },
+    { key: 'kelas', tab: 'Senarai Kelas & Murid', title: 'Senarai Kelas & Murid', desc: 'Senarai kelas di bawah setiap subjek, dengan pautan murid bagi setiap kelas.', kicker: 'SUBJEK DAN KELAS', stickers: ['stack','people','folder','link'] },
+    { key: 'hasil', tab: 'Hasil Kerja Murid', title: 'Hasil Kerja Murid', desc: 'Pautan hasil kerja murid mengikut subjek dan kelas.', kicker: 'HASIL PEMBELAJARAN', stickers: ['folder','photo','pencil','brush'] },
+    { key: 'pentaksiran', tab: 'Pentaksiran', title: 'Pentaksiran', desc: 'Rekod dan bahan pentaksiran mengikut subjek dan kelas.', kicker: 'REKOD PEMBELAJARAN', stickers: ['clipboard','rubric','chart','stamp'] }
   ];
   const palettes = ['profil','dskp','rpt','rph','jadual','kelas','hasil','pentaksiran'];
+  const stickerArt = {
+    apple: '<path d="M51 31c-6-12-1-21 12-25 1 12-3 20-12 25Z" fill="#7cae57" stroke="#fff" stroke-width="8"/><path d="M50 36c-12-11-31-7-34 9-4 17 9 37 23 39 6 1 8-3 12-3s7 4 13 3c15-3 28-22 24-39-4-16-24-20-38-9Z" fill="#ed6262" stroke="#fff" stroke-width="8"/><path d="M50 34c1-7 5-12 12-15" fill="none" stroke="#715044" stroke-width="4" stroke-linecap="round"/>',
+    book: '<path d="M12 25c15-8 29-5 38 4v49c-11-9-24-12-38-5V25Z" fill="#fffaf1" stroke="#fff" stroke-width="9"/><path d="M88 25c-15-8-29-5-38 4v49c11-9 24-12 38-5V25Z" fill="#fffaf1" stroke="#fff" stroke-width="9"/><path d="M50 29v49M21 37c9-3 17-2 23 2M21 48c8-3 16-2 23 2M79 37c-9-3-17-2-23 2M79 48c-8-3-16-2-23 2" fill="none" stroke="#7260b6" stroke-width="4" stroke-linecap="round"/>',
+    pencil: '<path d="m22 72 11-5 41-44 12 12-42 43-5 11-17-17Z" fill="#f2bd47" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="m69 28 9-10 14 14-10 10M22 72l17 17-18 5 1-22Z" fill="#ee8d69" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="m23 92 13-13" stroke="#65564d" stroke-width="4"/>',
+    bulb: '<path d="M50 12c-19 0-31 14-30 31 1 10 7 17 13 23 4 4 5 8 5 14h24c0-6 1-10 5-14 7-7 13-14 13-24 0-17-12-30-30-30Z" fill="#ffd75e" stroke="#fff" stroke-width="9"/><path d="M40 82h20M42 90h16M50 28v22M38 39l9 9M63 39l-9 9" fill="none" stroke="#7e5d2b" stroke-width="4" stroke-linecap="round"/>',
+    document: '<path d="M27 13h32l19 19v55H27V13Z" fill="#fffdf8" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M59 14v20h19M38 47h28M38 58h28M38 69h20" fill="none" stroke="#7869c7" stroke-width="4" stroke-linecap="round"/>',
+    folder: '<path d="M12 29c0-5 4-9 9-9h23l9 10h26c5 0 9 4 9 9v34c0 6-4 10-10 10H22c-6 0-10-4-10-10V29Z" fill="#f6c56b" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="M14 40h72" stroke="#d48d3d" stroke-width="4"/>',
+    link: '<g transform="rotate(-38 50 50)"><rect x="11" y="39" width="39" height="23" rx="11" fill="none" stroke="#fff" stroke-width="19"/><rect x="11" y="39" width="39" height="23" rx="11" fill="none" stroke="#4a9e9c" stroke-width="8"/><rect x="50" y="39" width="39" height="23" rx="11" fill="none" stroke="#fff" stroke-width="19"/><rect x="50" y="39" width="39" height="23" rx="11" fill="none" stroke="#4a9e9c" stroke-width="8"/></g>',
+    calendar: '<rect x="16" y="23" width="68" height="62" rx="9" fill="#fffaf2" stroke="#fff" stroke-width="9"/><path d="M17 40h66" stroke="#71a958" stroke-width="15"/><path d="M33 15v19M67 15v19" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M33 53h8m11 0h8m11 0h8M33 68h8m11 0h8" stroke="#779e5b" stroke-width="5" stroke-linecap="round"/>',
+    checklist: '<rect x="22" y="13" width="57" height="74" rx="8" fill="#fffaf4" stroke="#fff" stroke-width="9"/><path d="m31 37 5 5 8-10M31 57l5 5 8-10M51 38h17M51 58h17M31 74h37" fill="none" stroke="#6e9f51" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+    planner: '<path d="M18 23h64v61H18z" fill="#d9e6bd" stroke="#fff" stroke-width="9"/><path d="M18 37h64M30 15v18M49 15v18M68 15v18" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M31 51h10m11 0h10m11 0h7M31 67h10m11 0h10" stroke="#638849" stroke-width="4" stroke-linecap="round"/>',
+    notebook: '<rect x="25" y="15" width="56" height="72" rx="7" fill="#fff9f1" stroke="#fff" stroke-width="9"/><path d="M24 28h8m-8 14h8m-8 14h8m-8 14h8m5-33h32m-32 13h32m-32 13h23" stroke="#8f69bb" stroke-width="4" stroke-linecap="round"/><path d="M20 20v60" stroke="#70508d" stroke-width="4" stroke-dasharray="2 7" stroke-linecap="round"/>',
+    clock: '<circle cx="50" cy="52" r="35" fill="#fffdf9" stroke="#fff" stroke-width="10"/><circle cx="50" cy="52" r="29" fill="none" stroke="#239e9b" stroke-width="4"/><path d="M50 31v23l16 10" fill="none" stroke="#216e70" stroke-width="5" stroke-linecap="round"/><circle cx="50" cy="52" r="4" fill="#216e70"/>',
+    cloud: '<path d="M30 70h43c13 0 20-9 19-19-1-9-8-15-17-15-4-14-17-22-30-18-10 3-16 12-16 22-11-1-19 5-20 14-1 9 7 16 21 16Z" fill="#fffdf9" stroke="#fff" stroke-width="9"/><path d="M44 57h12m-6-6 6 6-6 6" fill="none" stroke="#8b65bd" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',
+    calendarDots: '<rect x="15" y="24" width="70" height="60" rx="9" fill="#fffaf4" stroke="#fff" stroke-width="9"/><path d="M16 41h68" stroke="#35aaa5" stroke-width="14"/><path d="M31 16v17m38-17v17" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="34" cy="55" r="3" fill="#21908c"/><circle cx="50" cy="55" r="3" fill="#21908c"/><circle cx="66" cy="55" r="3" fill="#21908c"/><circle cx="34" cy="69" r="3" fill="#21908c"/><circle cx="50" cy="69" r="3" fill="#21908c"/><circle cx="66" cy="69" r="3" fill="#21908c"/>',
+    photo: '<rect x="14" y="22" width="72" height="57" rx="8" fill="#fffdf6" stroke="#fff" stroke-width="10"/><circle cx="66" cy="38" r="7" fill="#f0b94d"/><path d="m22 69 20-22 13 13 9-10 16 19H22Z" fill="#65a98f" stroke="#fff" stroke-width="4" stroke-linejoin="round"/>',
+    stack: '<path d="m17 37 33-18 34 18-34 18-33-18Z" fill="#f0a0a0" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="m17 51 33 18 34-18M17 65l33 18 34-18" fill="none" stroke="#fff" stroke-width="11" stroke-linejoin="round"/><path d="m17 51 33 18 34-18M17 65l33 18 34-18" fill="none" stroke="#c75f67" stroke-width="4" stroke-linejoin="round"/>',
+    people: '<circle cx="50" cy="30" r="13" fill="#ef9b9e" stroke="#fff" stroke-width="8"/><circle cx="24" cy="41" r="10" fill="#f5c278" stroke="#fff" stroke-width="7"/><circle cx="76" cy="41" r="10" fill="#8cbb9d" stroke="#fff" stroke-width="7"/><path d="M26 79c0-15 10-25 24-25s24 10 24 25M7 77c0-12 6-19 17-19m69 19c0-12-6-19-17-19" fill="#c87989" stroke="#fff" stroke-width="9" stroke-linecap="round"/>',
+    brush: '<path d="m24 71 39-42 15 14-41 40-17 4 4-16Z" fill="#f2bd47" stroke="#fff" stroke-width="9" stroke-linejoin="round"/><path d="m61 32 9-11c6-7 17-3 13 5l-7 15" fill="#e77d72" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="m20 86 17-4" stroke="#865d39" stroke-width="4"/>',
+    clipboard: '<rect x="21" y="21" width="59" height="68" rx="8" fill="#fffaf5" stroke="#fff" stroke-width="9"/><rect x="37" y="12" width="27" height="17" rx="6" fill="#d483b9" stroke="#fff" stroke-width="7"/><path d="m32 48 5 5 8-10m8 5h17m-38 14 5 5 8-10m8 5h17" fill="none" stroke="#955588" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+    rubric: '<rect x="16" y="20" width="68" height="66" rx="7" fill="#fffaf5" stroke="#fff" stroke-width="9"/><path d="M16 42h68M16 64h68M39 20v66M62 20v66" stroke="#bb72a6" stroke-width="3"/><path d="m22 32 4 4 7-9m24 31 4 4 7-9" fill="none" stroke="#884978" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+    chart: '<path d="M16 83V18" stroke="#fff" stroke-width="11" stroke-linecap="round"/><path d="M16 83h70" stroke="#fff" stroke-width="11" stroke-linecap="round"/><rect x="29" y="56" width="13" height="27" rx="4" fill="#da83b6" stroke="#fff" stroke-width="6"/><rect x="50" y="40" width="13" height="43" rx="4" fill="#b477c8" stroke="#fff" stroke-width="6"/><rect x="71" y="25" width="13" height="58" rx="4" fill="#8367be" stroke="#fff" stroke-width="6"/>',
+    stamp: '<path d="m50 12 9 10 14-2 2 14 12 8-7 12 4 14-14 4-8 12-12-8-13 5-5-13-13-7 7-13-4-14 14-4 7-13 12 8 11-3Z" fill="#df98be" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="m36 51 10 10 20-23" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>'
+  };
+  function stickerSvg(type) { return `<svg class="sticker-art" viewBox="0 0 100 100" aria-hidden="true">${stickerArt[type] || stickerArt.document}</svg>`; }
   const readStored = () => {
     try { return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}'); }
     catch { return {}; }
@@ -51,7 +76,7 @@
   function schoolVector() {
     return `<svg class="school-vector" viewBox="0 0 420 220" role="img" aria-label="Ilustrasi vektor sekolah"><defs><linearGradient id="schoolFill" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fffdf8"/><stop offset="1" stop-color="#ead9bd"/></linearGradient></defs><path d="M22 196h376" stroke="#9e775b" stroke-width="5" stroke-linecap="round"/><path d="M48 194V101l162-65 163 65v93" fill="url(#schoolFill)" stroke="#916a4c" stroke-width="4"/><path d="M33 104 210 27l177 77" fill="#b87558" stroke="#885843" stroke-width="4" stroke-linejoin="round"/><path d="M62 108h296v86H62z" fill="#fffaf0" stroke="#987858" stroke-width="3"/><path d="M84 120h45v28H84zm69 0h45v28h-45zm72 0h45v28h-45zm70 0h42v28h-42z" fill="#bdd8d0" stroke="#8a7662" stroke-width="2"/><path d="M183 153h54v41h-54z" fill="#d0a77a" stroke="#8a694e" stroke-width="3"/><path d="M75 157h24v37H75zm248 0h24v37h-24z" fill="#d9e7e2" stroke="#8a7662" stroke-width="2"/><rect x="139" y="79" width="143" height="22" rx="4" fill="#fff8ec" stroke="#987858" stroke-width="2"/><text x="210" y="95" text-anchor="middle" font-size="12" font-family="Arial,sans-serif" fill="#664635" font-weight="700">SMK CONVENT KLANG</text><path d="M30 195c8-20 17-27 25-20 7-22 21-23 27 0 12-13 21-5 24 20M310 195c8-24 18-29 28-15 4-24 20-25 26-1 9-16 21-12 26 16" fill="#84a86f" stroke="#668b58" stroke-width="2"/></svg>`;
   }
-  function renderCarousel() {
+  function renderCarousel(direction = 'next') {
     const section = currentSection();
     document.body.dataset.theme = section.key;
     document.title = `${section.tab} | Nor Raffarina Binti Musa`;
@@ -59,12 +84,21 @@
     document.querySelector('.teacher-name').textContent = p.name || PROFILE_DEFAULT.name;
     document.querySelector('.school-name').textContent = (p.school || PROFILE_DEFAULT.school).toUpperCase();
     const visual = section.key === 'profil'
-      ? `<div class="hero-visual"><img class="teacher-cutout" src="assets/guru-nor-raffarina.png" alt="Nor Raffarina Binti Musa">${schoolVector()}</div>`
+      ? `<div class="hero-visual"><img class="teacher-cutout" src="assets/guru-nor-raffarina.png" alt="Nor Raffarina Binti Musa"></div>`
       : '<div class="hero-visual" aria-hidden="true"></div>';
-    const stickers = section.stickers.map((item, i) => `<span class="sticker sticker-${i+1}" aria-hidden="true">${item}</span>`).join('');
-    card.innerHTML = `<div class="hero-copy"><span class="hero-kicker">${esc(section.kicker)}</span><h1 class="hero-title">${esc(section.title)}</h1><p class="hero-subtitle">${esc(section.desc)}</p><span class="slide-badge"><span></span>${esc(section.tab)}</span></div>${visual}<div class="sticker-cloud">${stickers}</div>`;
-    document.getElementById('peekLeft').textContent = sections[(current + sections.length - 1) % sections.length].tab;
-    document.getElementById('peekRight').textContent = sections[(current + 1) % sections.length].tab;
+    card.dataset.direction = direction;
+    card.classList.toggle('profile-slide', section.key === 'profil');
+    card.classList.remove('slide-in-next', 'slide-in-previous');
+    void card.offsetWidth;
+    card.classList.add(direction === 'previous' ? 'slide-in-previous' : 'slide-in-next');
+    card.innerHTML = `<div class="hero-copy"><span class="hero-kicker">${esc(section.kicker)}</span><h1 class="hero-title">${esc(section.title)}</h1><p class="hero-subtitle">${esc(section.desc)}</p><span class="slide-badge"><span></span>${esc(section.tab)}</span></div>${visual}`;
+    const left = sections[(current + sections.length - 1) % sections.length];
+    const right = sections[(current + 1) % sections.length];
+    const makePeek = item => `<span class="peek-index">${String(sections.indexOf(item) + 1).padStart(2, '0')}</span><strong>${esc(item.tab)}</strong><span class="peek-desc">${esc(item.desc)}</span>`;
+    document.getElementById('peekLeft').innerHTML = makePeek(left);
+    document.getElementById('peekLeft').dataset.theme = left.key;
+    document.getElementById('peekRight').innerHTML = makePeek(right);
+    document.getElementById('peekRight').dataset.theme = right.key;
     tabs.forEach((tab, i) => { tab.classList.toggle('active', i === current); if (i === current) tab.setAttribute('aria-current','page'); else tab.removeAttribute('aria-current'); });
     document.getElementById('carouselDots').innerHTML = sections.map((item, i) => `<button type="button" class="carousel-dot ${i === current ? 'active' : ''}" data-slide="${i}" aria-label="Papar ${esc(item.tab)}" ${i === current ? 'aria-current="true"' : ''}></button>`).join('');
     renderDetails();
@@ -276,8 +310,9 @@
     if (dot) setSlide(Number(dot.dataset.slide));
   });
   function setSlide(index) {
+    const direction = index < current ? 'previous' : 'next';
     current = (index + sections.length) % sections.length;
-    renderCarousel();
+    renderCarousel(direction);
     document.getElementById('mainTabs').classList.remove('open');
     document.getElementById('menuToggle').setAttribute('aria-expanded','false');
     document.getElementById('menuToggle').setAttribute('aria-label','Buka menu');

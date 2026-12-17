@@ -5,13 +5,20 @@ Laman statik Bahasa Melayu untuk GitHub Pages. Fail yang diperlukan ialah:
 - `index.html`
 - `styles.css`
 - `app.js`
-- folder `assets/`
+- folder `assets/` (gambar dan ikon app)
+- `manifest.webmanifest`
+- `service-worker.js`
+- `pwa.js`
 
 ## Terbitkan melalui GitHub Pages
 
 1. Muat naik fail dan folder di atas ke repositori GitHub.
 2. Buka **Settings → Pages** pada repositori.
 3. Pilih **Deploy from a branch**, pilih cabang `main` dan folder `/ (root)`, kemudian simpan.
+
+## Pasang ke skrin utama
+
+Laman ini disediakan sebagai PWA dan boleh dipasang melalui Safari di iPhone atau Chrome di Android selepas diterbitkan melalui GitHub Pages (HTTPS). Pilih **Tambah ke Skrin Utama** di iPhone, atau **Install app** di Android. Ia membuka laman dalam paparan seperti aplikasi, tanpa muat turun App Store.
 
 ## Simpanan maklumat
 
