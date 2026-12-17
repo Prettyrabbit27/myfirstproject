@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ms">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fbf7f1">
+  <meta name="description" content="Laman rasmi PdP individu Nor Raffarina Binti Musa, SMK Convent Klang.">
+  <title>Nor Raffarina Binti Musa | Laman PdP</title>
+  <link rel="icon" href="assets/logo-smk-convent-klang.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-theme="profil">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="identity" href="#utama" aria-label="Kembali ke laman utama">
+        <img class="school-crest" src="assets/logo-smk-convent-klang.png" alt="Logo SMK Convent Klang">
+        <span class="identity-rule" aria-hidden="true"></span>
+        <span class="identity-copy">
+          <span class="school-name">SMK CONVENT KLANG</span>
+          <span class="teacher-name">Nor Raffarina Binti Musa</span>
+          <span class="identity-caption">LAMAN RASMI PdP GURU</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+      <nav class="liquid-tabs" id="mainTabs" aria-label="Bahagian laman">
+        <button class="tab active" type="button" data-slide="0" aria-current="page">Profil Guru</button>
+        <button class="tab" type="button" data-slide="1">DSKP</button>
+        <button class="tab" type="button" data-slide="2">RPT</button>
+        <button class="tab" type="button" data-slide="3">RPH</button>
+        <button class="tab" type="button" data-slide="4">Jadual Kelas</button>
+        <button class="tab" type="button" data-slide="5">Senarai Kelas &amp; Murid</button>
+        <button class="tab" type="button" data-slide="6">Hasil Kerja Murid</button>
+        <button class="tab" type="button" data-slide="7">Pentaksiran</button>
+      </nav>
+    </header>
+
+    <main id="utama">
+      <section class="carousel-wrap" aria-label="Pilih bahagian laman">
+        <button class="carousel-arrow previous" id="previousSlide" type="button" aria-label="Bahagian sebelumnya">‹</button>
+        <div class="carousel-peek peek-left" id="peekLeft" aria-hidden="true"></div>
+        <article class="carousel-card" id="carouselCard" aria-live="polite"></article>
+        <div class="carousel-peek peek-right" id="peekRight" aria-hidden="true"></div>
+        <button class="carousel-arrow next" id="nextSlide" type="button" aria-label="Bahagian seterusnya">›</button>
+        <div class="carousel-dots" id="carouselDots" aria-label="Kedudukan carousel"></div>
+      </section>
+
+      <section class="detail-section" id="detailSection" aria-live="polite"></section>
+    </main>
+
+    <footer class="site-footer">
+      <span class="footer-left"><span class="footer-mark" aria-hidden="true">◈</span> PdP Guru <i></i> SMK Convent Klang</span>
+      <span class="footer-motto">Tulus dengan Fadilah, Azam dengan Bakti</span>
+    </footer>
+  </div>
+
+  <dialog class="edit-dialog" id="editDialog" aria-labelledby="dialogTitle">
+    <form method="dialog" id="editForm" class="dialog-card">
+      <button class="dialog-close" type="button" id="closeDialog" aria-label="Tutup">×</button>
+      <p class="eyebrow" id="dialogEyebrow">PROFIL GURU</p>
+      <h2 id="dialogTitle">Tambah maklumat</h2>
+      <div id="dialogFields"></div>
+      <div class="dialog-actions">
+        <button class="button button-quiet" type="button" id="cancelDialog">Batal</button>
+        <button class="button button-solid" type="submit" id="saveDialog">Simpan</button>
+      </div>
+      <p class="dialog-note">Maklumat disimpan dalam pelayar ini sahaja.</p>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
