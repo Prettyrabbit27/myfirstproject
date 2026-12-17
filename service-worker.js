@@ -1,8 +1,8 @@
-const CACHE_NAME = 'laman-pdp-v3';
+const CACHE_NAME = 'laman-pdp-v10';
 const APP_FILES = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './assets/logo-smk-convent-klang.png', './assets/guru-nor-raffarina.png',
-  './assets/icons/apple-touch-icon-v2.png', './assets/icons/icon-192-v2.png', './assets/icons/icon-512-v2.png', './assets/icons/icon-maskable-512-v2.png'
+  './assets/icons/apple-touch-icon-v9.png', './assets/icons/icon-192-v9.png', './assets/icons/icon-512-v9.png', './assets/icons/icon-maskable-512-v9.png'
 ];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
